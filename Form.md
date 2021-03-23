@@ -9,7 +9,7 @@
 * **Redirect** string
 
   Redirect is used when with the default handlers to return `303 See Other` and points the browser to the set value.
-* **ReCAPTHCA** bool
+* **ReCAPTCHA** bool
 
   When ReCAPTCHA is set to `true` the default handlers with verify the `g-recaptcha-response` field.
 * **Ignore** []string
