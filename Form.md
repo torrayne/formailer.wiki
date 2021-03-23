@@ -14,4 +14,4 @@
   When ReCAPTCHA is set to `true` the default handlers with verify the `g-recaptcha-response` field.
 * **Ignore** []string
 
-  Ignore is a list of fields to remove from `Email.Order`. Making it easy to keep verification fields out of emails.
+  Ignore is a list of fields to remove from `Submission.Order`. Making it easy to keep verification fields out of emails.
