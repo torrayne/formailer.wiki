@@ -1,7 +1,3 @@
-# Forms
-
-## Options
-
 * **Name** string
 
   Name is a case-sensitive string used to look up forms while parsing a submission. It will be matched to your `_form_name` field.
